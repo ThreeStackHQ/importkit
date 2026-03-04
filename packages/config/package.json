@@ -1,0 +1,10 @@
+{
+  "name": "@importkit/config",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "tailwind.config.ts",
+    "tsconfig.base.json",
+    "eslint-preset.js"
+  ]
+}
