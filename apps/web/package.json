@@ -9,28 +9,29 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "react": "^18",
-    "react-dom": "^18",
+    "@importkit/db": "workspace:*",
+    "@neondatabase/serverless": "^0.9.0",
+    "bcryptjs": "^2.4.3",
+    "bullmq": "^5.0.0",
+    "drizzle-orm": "^0.30.0",
+    "ioredis": "^5.3.2",
+    "lucide-react": "^0.577.0",
     "next": "14.2.35",
     "next-auth": "5.0.0-beta.19",
-    "bcryptjs": "^2.4.3",
-    "zod": "^3.22.4",
+    "react": "^18",
+    "react-dom": "^18",
     "stripe": "^14.0.0",
-    "@importkit/db": "workspace:*",
-    "drizzle-orm": "^0.30.0",
-    "@neondatabase/serverless": "^0.9.0",
-    "bullmq": "^5.0.0",
-    "ioredis": "^5.3.2"
+    "zod": "^3.22.4"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
-    "@types/bcryptjs": "^2.4.6",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.35"
+    "typescript": "^5"
   }
 }

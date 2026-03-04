@@ -59,7 +59,7 @@ export async function GET(
     const data = rows[0].data as Record<string, unknown>;
     const fields = Object.keys(data);
     const header = fields.join(',');
-    const csvRows = rows.map((r) => {
+    const csvRows = rows.map((r: typeof rows[number]) => {
       const rowData = r.data as Record<string, unknown>;
       return fields
         .map((f) => {
@@ -81,5 +81,5 @@ export async function GET(
     );
   }
 
-  return withCors(NextResponse.json({ rows: rows.map((r) => r.data) }));
+  return withCors(NextResponse.json({ rows: rows.map((r: typeof rows[number]) => r.data) }));
 }
