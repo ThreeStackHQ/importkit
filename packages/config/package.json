@@ -1,0 +1,7 @@
+{
+  "name": "@importkit/config",
+  "version": "0.0.1",
+  "exports": {
+    "./tsconfig": "./tsconfig.base.json"
+  }
+}

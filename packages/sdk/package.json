@@ -1,0 +1,10 @@
+{
+  "name": "@importkit/sdk",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}

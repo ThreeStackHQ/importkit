@@ -1,0 +1,12 @@
+{
+  "name": "importkit",
+  "private": true,
+  "scripts": {
+    "build": "pnpm --filter @importkit/web run build",
+    "dev": "pnpm --parallel dev"
+  },
+  "workspaces": ["apps/*", "packages/*"],
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "es5-ext", "msgpackr-extract", "unrs-resolver"]
+  }
+}

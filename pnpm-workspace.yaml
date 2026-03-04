@@ -1,0 +1,9 @@
+packages:
+  - apps/*
+  - packages/*
+
+ignoredBuiltDependencies:
+  - es5-ext
+  - esbuild
+  - msgpackr-extract
+  - unrs-resolver
